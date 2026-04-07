@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    .container-fliud {
+      padding: 5% 5%;
+    }
+
+    .topbar {
+      background: #1c6526;
+      color: #ffffff;
+      overflow: hidden;
+      white-space: nowrap;
+      padding: .28rem;
+
+    }
+
+    .addition-header {
+      background: #ffe437;
+      border-bottom: 1px solid #e8c82f;
+    }
+
+    .addition-header .nav-link,
+    .addition-header .icon-links a {
+      color: #231414;
+      font-weight: 700;
+    }
+
+    .addition-header .icon-links {
+      display: flex;
+      align-items: center;
+      gap: 1.1rem;
+    }
+
+    .addition-header .icon-links a {
+      font-size: 1.5rem;      /* Add this to your <style> section */
+      
+      .card:hover .card-img-top {
+        transform: scale(1.1);
+        transition: transform 0.3s ease-in-out;
+      }
+      
+      .card-img-top {
+        transition: transform 0.3s ease-in-out;
+      }
+      color: #231414;
+    }
+
+    .addition-header .minimart-image {
+      max-height: 65px;
+      width: auto;
+    }
+
+    .topbar .scroll {
+      display: inline-block;
+      padding-left: 100%;
+      animation: marquee 18s linear infinite;/
+    }
+
+    @keyframes marquee {
+      0% {
+        transform: translateX(100%);
+      }
+
+      100% {
+        transform: translateX(-100%);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="container-fluid px-3">
+      <marquee scrollamount="10"><span style="margin-right: 150px;">Welcome To MiniMart</span>
+        <span style="margin-right: 150px;">• Free shipping on above order of Rs 1000/-</span>
+        <span style="margin-right: 150px;">• Sign up & enjoy 5% off</span>
+      </marquee>
+    </div>
+  </div>
+
+  <header class="addition-header py-3">
+    <div class="container-fluid px-3">
+      <div class="d-flex flex-wrap align-items-center justify-content-between">
+        <a class="d-flex align-items-center me-3" href="#">
+          <img src="https://myminimart.in/wp-content/uploads/2025/08/cropped-Transparrent-minimart-Mobile.png"
+            alt="MiniMart Logo" class="img-fluid minimart-image">
+        </a>
+
+        <nav>
+          <ul class="nav justify-content-center flex-wrap mb-0">
+            <li class="nav-item"><a class="nav-link px-3" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#">Shop</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#">Contact</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#">About us</a></li>
+          </ul>
+        </nav>
+
+        <div class="d-flex align-items-center icon-links gap-3" style="margin-left: -20px;">
+          <a href="#"><i class="bi bi-search"></i></a>
+          <a href="#"><i class="bi bi-heart"></i></a>
+          <a href="#"><i class="bi bi-person"></i></a>
+          <a href="#"><i class="bi bi-bag-plus"></i></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container-fluid p-0">
+    <img src="https://myminimart.in/wp-content/uploads/2025/07/Minimart-Banner.png" width="100%" alt="">
+  </div>
+  <div class="container my-4">
+    <h3 class="fw-bold text-primary mb-4">Shop by Category</h3>
+
+    <div class="row g-3">
+
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="text-center p-2 ">
+          <button class="btn btn-outline-danger w-100">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Atta-rice-dal-300x300.jpg"
+              class="img-fluid mb-2">
+            <div>Grocery</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="text-center p-2 ">
+          <button class="btn btn-outline-danger w-100">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Biscuit-cake-1-300x300.jpg"
+              class="img-fluid mb-2">
+            <div>Biscuits Cake</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="text-center p-2 ">
+          <button class="btn btn-outline-danger w-100">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Vegetables-300x300.jpg" class="img-fluid mb-2">
+            <div>Vegetables</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="text-center p-2 ">
+          <button class="btn btn-outline-danger w-100">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Spices-salt-sugar-300x300.jpg"
+              class="img-fluid mb-2">
+            <div>Spices</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="text-center p-2 ">
+          <button class="btn btn-outline-danger w-100">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Personal-Care-1-300x300.jpg"
+              class="img-fluid mb-2">
+            <div>Personal Care</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="text-center p-2 ">
+          <button class="btn btn-outline-danger w-100">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Hair-Care-300x300.jpg" class="img-fluid mb-2">
+            <div>Hair Care</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="text-center p-2 ">
+          <button class="btn btn-outline-danger w-100">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Cleaning-essentials-300x300.jpg"
+              class="img-fluid mb-2">
+            <div>Cleaning Things</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="text-center p-2 ">
+          <button class="btn btn-outline-danger w-100">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Health-Wellness-300x300.jpg"
+              class="img-fluid mb-2">
+            <div>Health & Wellness</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="text-center p-2 ">
+          <button class="btn btn-outline-danger w-100">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Stationery-300x300.jpg" class="img-fluid mb-2">
+            <div>Stationery</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="text-center p-2 ">
+          <button class="btn btn-outline-danger w-100">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Stationery-300x300.jpg" class="img-fluid mb-2">
+            <div>Stationery</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="text-center p-2 ">
+          <button class="btn btn-outline-danger w-100">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Cold-Drinks-300x300.jpg" class="img-fluid mb-2">
+            <div>Cold Drinks</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <div class="text-center p-2 ">
+          <button class="btn btn-outline-danger w-100">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Offer-section-1-300x300.jpg"
+              class="img-fluid mb-2">
+            <div>Offer Section</div>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Featured Products Section -->
+  <div class="container my-5">
+    <h2 class="fw-bold mb-4" style="color: #8B6F47; font-size: 2rem;">Featured Products</h2>
+
+    <div class="row g-4">
+      <!-- Product 1 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm h-100 position-relative">
+          <div class="position-relative overflow-hidden" style="height: 250px;">
+            <img src="https://myminimart.in/wp-content/uploads/2025/08/7-Up-300x300.jpg"
+              class="card-img-top w-100 h-100 object-fit-cover" alt="7UP Soft Drink">
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold mb-2">7UP Soft Drink</h5>
+            <p class="card-text mb-3">
+              <span class="fw-bold">₹40.00</span> – <span class="fw-bold">₹100.00</span>
+            </p>
+            <button class="btn w-100" style="background: #9B7E56; color: white; border: none;">
+              <i class="bi bi-bag-check"></i> Select options
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm h-100 position-relative">
+          <span class="badge bg-danger position-absolute top-0 start-50 translate-middle-x mt-2"
+            style="z-index: 10;"></span>
+          <div class="position-relative overflow-hidden" style="height: 250px;">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Aashirvaad-300x300.jpg"
+              class="card-img-top w-100 h-100 object-fit-cover" alt="Aashirvaad Atta">
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold mb-2">Aashirvaad Atta 1kg</h5>
+            <p class="card-text mb-3">
+              <span style="text-decoration: line-through; color: #999;">₹52.00</span> <span
+                class="fw-bold">₹48.00</span>
+            </p>
+            <button class="btn w-100" style="background: #9B7E56; color: white; border: none;">
+              <i class="bi bi-bag-plus"></i> Add to cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm h-100 position-relative">
+          <span class="badge bg-danger position-absolute top-0 start-50 translate-middle-x mt-2"
+            style="z-index: 10;"></span>
+          <div class="position-relative overflow-hidden" style="height: 250px;">
+            <img src="https://myminimart.in/wp-content/uploads/2025/08/Bakefresh-Cream-Cracker-Biscuits-300x300.jpg"
+              class="card-img-top w-100 h-100 object-fit-cover" alt="Aashirvaad Atta">
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold mb-2">Aashirvaad Atta 1kg</h5>
+            <p class="card-text mb-3">
+              <span style="text-decoration: line-through; color: #999;">₹52.00</span> <span
+                class="fw-bold">₹48.00</span>
+            </p>
+            <button class="btn w-100" style="background: #9B7E56; color: white; border: none;">
+              <i class="bi bi-bag-plus"></i> Add to cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Product 4 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm h-100 position-relative">
+          <span class="badge bg-danger position-absolute top-0 start-50 translate-middle-x mt-2"
+            style="z-index: 10;"></span>
+          <div class="position-relative overflow-hidden" style="height: 250px;">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Biryani-300x300.jpg"
+              class="card-img-top w-100 h-100 object-fit-cover" alt="Aashirvaad Atta">
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold mb-2">Aashirvaad Atta 1kg</h5>
+            <p class="card-text mb-3">
+              <span style="text-decoration: line-through; color: #999;">₹52.00</span> <span
+                class="fw-bold">₹48.00</span>
+            </p>
+            <button class="btn w-100" style="background: #9B7E56; color: white; border: none;">
+              <i class="bi bi-bag-plus"></i> Add to cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Product 5 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm h-100 position-relative">
+          <span class="badge bg-danger position-absolute top-0 start-50 translate-middle-x mt-2"
+            style="z-index: 10;"></span>
+          <div class="position-relative overflow-hidden" style="height: 250px;">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Yippee-300x300.jpg"
+              class="card-img-top w-100 h-100 object-fit-cover" alt="Aashirvaad Atta">
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold mb-2">Aashirvaad Atta 1kg</h5>
+            <p class="card-text mb-3">
+              <span style="text-decoration: line-through; color: #999;">₹52.00</span> <span
+                class="fw-bold">₹48.00</span>
+            </p>
+            <button class="btn w-100" style="background: #9B7E56; color: white; border: none;">
+              <i class="bi bi-bag-plus"></i> Add to cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Product 6 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm h-100 position-relative">
+          <span class="badge bg-danger position-absolute top-0 start-50 translate-middle-x mt-2"
+            style="z-index: 10;"></span>
+          <div class="position-relative overflow-hidden" style="height: 250px;">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Red-Chili-300x300.jpg"
+              class="card-img-top w-100 h-100 object-fit-cover" alt="Aashirvaad Atta">
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold mb-2">Aashirvaad Atta 1kg</h5>
+            <p class="card-text mb-3">
+              <span style="text-decoration: line-through; color: #999;">₹52.00</span> <span
+                class="fw-bold">₹48.00</span>
+            </p>
+            <button class="btn w-100" style="background: #9B7E56; color: white; border: none;">
+              <i class="bi bi-bag-plus"></i> Add to cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Product 7 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm h-100 position-relative">
+          <span class="badge bg-danger position-absolute top-0 start-50 translate-middle-x mt-2"
+            style="z-index: 10;"></span>
+          <div class="position-relative overflow-hidden" style="height: 250px;">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Comfort-300x300.jpeg"
+              class="card-img-top w-100 h-100 object-fit-cover" alt="Aashirvaad Atta">
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold mb-2">Aashirvaad Atta 1kg</h5>
+            <p class="card-text mb-3">
+              <span style="text-decoration: line-through; color: #999;">₹52.00</span> <span
+                class="fw-bold">₹48.00</span>
+            </p>
+            <button class="btn w-100" style="background: #9B7E56; color: white; border: none;">
+              <i class="bi bi-bag-plus"></i> Add to cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm h-100 position-relative">
+          <span class="badge bg-danger position-absolute top-0 start-50 translate-middle-x mt-2"
+            style="z-index: 10;"></span>
+          <div class="position-relative overflow-hidden" style="height: 250px;">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Jira-300x300.jpg"
+              class="card-img-top w-100 h-100 object-fit-cover" alt="Aashirvaad Atta">
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold mb-2">Aashirvaad Atta 1kg</h5>
+            <p class="card-text mb-3">
+              <span style="text-decoration: line-through; color: #999;">₹52.00</span> <span
+                class="fw-bold">₹48.00</span>
+            </p>
+            <button class="btn w-100" style="background: #9B7E56; color: white; border: none;">
+              <i class="bi bi-bag-plus"></i> Add to cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Product 9 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm h-100 position-relative">
+          <span class="badge bg-danger position-absolute top-0 start-50 translate-middle-x mt-2"
+            style="z-index: 10;"></span>
+          <div class="position-relative overflow-hidden" style="height: 250px;">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/CP-Strong-300x300.jpg"
+              class="card-img-top w-100 h-100 object-fit-cover" alt="Aashirvaad Atta">
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold mb-2">Aashirvaad Atta 1kg</h5>
+            <p class="card-text mb-3">
+              <span style="text-decoration: line-through; color: #999;">₹52.00</span> <span
+                class="fw-bold">₹48.00</span>
+            </p>
+            <button class="btn w-100" style="background: #9B7E56; color: white; border: none;">
+              <i class="bi bi-bag-plus"></i> Add to cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Product 10 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm h-100 position-relative">
+          <span class="badge bg-danger position-absolute top-0 start-50 translate-middle-x mt-2"
+            style="z-index: 10;"></span>
+          <div class="position-relative overflow-hidden" style="height: 250px;">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Horlicka-300x300.jpg"
+              class="card-img-top w-100 h-100 object-fit-cover" alt="Aashirvaad Atta">
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold mb-2">Aashirvaad Atta 1kg</h5>
+            <p class="card-text mb-3">
+              <span style="text-decoration: line-through; color: #999;">₹52.00</span> <span
+                class="fw-bold">₹48.00</span>
+            </p>
+            <button class="btn w-100" style="background: #9B7E56; color: white; border: none;">
+              <i class="bi bi-bag-plus"></i> Add to cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Product 11 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm h-100 position-relative">
+          <span class="badge bg-danger position-absolute top-0 start-50 translate-middle-x mt-2"
+            style="z-index: 10;"></span>
+          <div class="position-relative overflow-hidden" style="height: 250px;">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Hair-and-care.jpeg"
+              class="card-img-top w-100 h-100 object-fit-cover" alt="Aashirvaad Atta">
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold mb-2">Aashirvaad Atta 1kg</h5>
+            <p class="card-text mb-3">
+              <span style="text-decoration: line-through; color: #999;">₹52.00</span> <span
+                class="fw-bold">₹48.00</span>
+            </p>
+            <button class="btn w-100" style="background: #9B7E56; color: white; border: none;">
+              <i class="bi bi-bag-plus"></i> Add to cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Product 12 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card border-0 shadow-sm h-100 position-relative">
+          <span class="badge bg-danger position-absolute top-0 start-50 translate-middle-x mt-2"
+            style="z-index: 10;"></span>
+          <div class="position-relative overflow-hidden" style="height: 250px;">
+            <img src="https://myminimart.in/wp-content/uploads/2025/07/Jira-300x300.jpg"
+              class="card-img-top w-100 h-100 object-fit-cover" alt="Aashirvaad Atta">
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold mb-2">Aashirvaad Atta 1kg</h5>
+            <p class="card-text mb-3">
+              <span style="text-decoration: line-through; color: #999;">₹52.00</span> <span
+                class="fw-bold">₹48.00</span>
+            </p>
+            <button class="btn w-100" style="background: #9B7E56; color: white; border: none;">
+              <i class="bi bi-bag-plus"></i> Add to cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Navigation Bar -->
+      <div class="fixed-bottom" style="background: #FFD700; border-top: 1px solid #E8C82F; padding: 0;">
+        <div class="d-flex justify-content-around align-items-center" style="height: 60px;">
+          <a href="#" class="text-center text-decoration-none" style="color: #231414; flex: 1;">
+            <div style="font-size: 1.8rem;"><i class="bi bi-house-fill"></i></div>
+            <div style="font-size: 0.85rem; font-weight: 600;">Shop</div>
+          </a>
+          <a href="#" class="text-center text-decoration-none" style="color: #231414; flex: 1;">
+            <div style="font-size: 1.8rem;"><i class="bi bi-search"></i></div>
+            <div style="font-size: 0.85rem; font-weight: 600;">Search</div>
+          </a>
+          <a href="#" class="text-center text-decoration-none position-relative" style="color: #231414; flex: 1;">
+            <div style="font-size: 1.8rem;"><i class="bi bi-bag-fill"></i></div>
+            <span class=" position-absolute"
+              style="top: 5px; right: 15px; border-radius: 50%; width: 22px; height: 22px; display: flex; align-items: center; justify-content: center; font-size: 0.75rem;"></span>
+            <div style="font-size: 0.85rem; font-weight: 600;">Cart</div>
+          </a>
+        </div>
+      </div>
+
+      <div style="height: 6px;"></div>
+
+      <div class="bg-light py-1">
+        <div class="container">
+          <div class="row">
+
+            <div class="col-md-3">
+              <h2 class="fw-bold mb-3">Company</h2>
+              <a href="#" class="d-block text-dark text-decoration-none mb-2">About</a>
+              <a href="#" class="d-block text-dark text-decoration-none mb-2">Account</a>
+              <a href="#" class="d-block text-dark text-decoration-none mb-2">Career</a>
+              <a href="#" class="d-block text-dark text-decoration-none mb-2">Privacy Policy</a>
+              <a href="#" class="d-block text-dark text-decoration-none">Terms & Conditions</a>
+            </div>
+
+            <div class="col-md-3">
+              <h2 class="fw-bold mb-3">Account</h2>
+              <a href="#" class="d-block text-dark text-decoration-none mb-2">Help Ticket</a>
+              <a href="#" class="d-block text-dark text-decoration-none mb-2">Track My Order</a>
+              <a href="#" class="d-block text-dark text-decoration-none mb-2">View Cart</a>
+              <a href="#" class="d-block text-dark text-decoration-none">Wishlist</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
